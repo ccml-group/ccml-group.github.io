@@ -1,7 +1,7 @@
 window.CCML_SCHOLAR = {
   "author_id": "iqaMS78AAAAJ",
-  "updated_at": "2026-11-23T07:39:43+00:00",
-  "citations": 1184,
+  "updated_at": "2026-11-30T08:23:58+00:00",
+  "citations": 1197,
   "h_index": 15,
   "i10_index": 18,
   "graph": [
@@ -35,15 +35,15 @@ window.CCML_SCHOLAR = {
     },
     {
       "year": 2024,
-      "citations": 110
+      "citations": 109
     },
     {
       "year": 2025,
-      "citations": 217
+      "citations": 218
     },
     {
       "year": 2026,
-      "citations": 435
+      "citations": 446
     }
   ]
 };
