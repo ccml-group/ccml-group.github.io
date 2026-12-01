@@ -77,9 +77,10 @@ for filename in ['news.html', 'ko/news.html']:
     news = (ROOT / filename).read_text()
     rows = re.findall(r'<article class="news-row(?: news-row--pinned)?"[^>]*>', news)
     dates = re.findall(r'<time datetime="([\d-]+)">', news)
-    assert len(rows) == 6 and 'news-row--pinned' in rows[0]
+    assert len(rows) == 7 and 'news-row--pinned' in rows[0]
     assert news.count('news-row--pinned') == 1
-    assert len(dates) == 5 and dates == sorted(dates, reverse=True)
+    assert 'id="materials-ai-hackathon"' in rows[1] and dates[0] == '2026-11-27'
+    assert len(dates) == 6 and dates == sorted(dates, reverse=True)
     assert ('Open call' if filename == 'news.html' else '상시 모집') in news
 for p in pubs:
     if 'toc' in p:
