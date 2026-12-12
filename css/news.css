@@ -5,6 +5,11 @@
 .news-copy p {max-width:760px}
 .news-copy p+p {margin-top:10px}
 .news-copy .text-link {margin-top:14px; font-size:14px}
+.news-photo {display:block; width:150px; max-width:100%; height:auto; margin-top:16px; border-radius:4px}
+@media(min-width:760px) {
+  .news-copy--with-photo {display:grid; grid-template-columns:minmax(0,1fr) 150px; gap:28px; align-items:start}
+  .news-photo {margin-top:0}
+}
 .news-date time {font-variant-numeric:tabular-nums}
 .news-feed>.news-row:last-child {border-bottom:1px solid var(--line)}
 @media(max-width:600px) {.news-feed .news-row--pinned{padding:22px 20px}.news-feed .news-row h2{font-size:20px}.news-feed .news-pin{display:inline-block;margin:0 12px 0 0}}
