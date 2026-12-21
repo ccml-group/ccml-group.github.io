@@ -1,7 +1,7 @@
 window.CCML_SCHOLAR = {
   "author_id": "iqaMS78AAAAJ",
-  "updated_at": "2026-12-14T14:06:31+00:00",
-  "citations": 1225,
+  "updated_at": "2026-12-21T05:41:16+00:00",
+  "citations": 1239,
   "h_index": 15,
   "i10_index": 18,
   "graph": [
@@ -11,39 +11,39 @@ window.CCML_SCHOLAR = {
     },
     {
       "year": 2018,
-      "citations": 31
+      "citations": 29
     },
     {
       "year": 2019,
-      "citations": 37
+      "citations": 38
     },
     {
       "year": 2020,
-      "citations": 59
+      "citations": 60
     },
     {
       "year": 2021,
-      "citations": 83
+      "citations": 80
     },
     {
       "year": 2022,
-      "citations": 91
+      "citations": 93
     },
     {
       "year": 2023,
-      "citations": 96
+      "citations": 97
     },
     {
       "year": 2024,
-      "citations": 111
+      "citations": 110
     },
     {
       "year": 2025,
-      "citations": 219
+      "citations": 207
     },
     {
       "year": 2026,
-      "citations": 469
+      "citations": 492
     }
   ]
 };
